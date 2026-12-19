@@ -1,0 +1,5 @@
+muestra,metodo,inicial,apertura,cierre,descartes_borde,descartes_tamano,final,umbral_otsu
+A,Otsu,125,101,100,6,46,48,127.0
+A,Adaptativo,214,119,119,7,64,48,
+B,Otsu,191,112,110,9,53,48,131.0
+B,Adaptativo,235,125,125,6,71,48,
